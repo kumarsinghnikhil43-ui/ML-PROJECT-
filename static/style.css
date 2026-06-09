@@ -94,6 +94,7 @@ h1 {
     font-weight: 800;
     background: linear-gradient(to right, #a78bfa, #60a5fa);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
